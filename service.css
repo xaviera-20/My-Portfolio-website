@@ -1,0 +1,20 @@
+body{
+    background: blueviolet;
+    padding: 30px;
+}
+a{
+    color: bisque;
+    text-decoration: none;
+     padding: 8px ;
+     border-radius: 4px;
+    transition: all 0.3s ease;
+}
+ a:hover{
+    background-color: blue;
+    color: bisque;
+}
+header{
+    padding: 20px;
+    background-color: indigo;
+    text-align: center;
+}

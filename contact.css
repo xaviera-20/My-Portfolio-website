@@ -1,0 +1,152 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: blueviolet;
+    padding: 30px;
+}
+ main {
+    width: 100%;
+    max-height: fit-content;
+     padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+     border-radius: 15px;
+    background-color: rgb(133, 77, 224);
+    text-align: center;
+            
+}
+ section {
+            text-align: center;
+            padding: 25px;
+            border-radius: 15px;
+            width: 100%;
+            max-width: 800px;
+        }
+
+ header {
+            padding: 25px;
+          background: indigo;
+            text-align: center;
+            border-radius: 6px;
+            margin-bottom: 20px;
+ }
+ a {
+            color: bisque;
+            text-decoration: none;
+            padding: 8px ;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+ a:hover{
+    background-color: blue;
+    color: bisque;
+}
+form{
+      padding: 25px;
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+}
+input{
+    
+     width: 100%;
+    max-width: 400px;
+    border-radius: 5px;
+    padding: 15px;
+    border-radius: 5px;
+    border: 2px solid rgba(219, 216, 37, 0.699);
+      justify-content: center;
+    align-items: center;
+}
+input::placeholder{
+       border-radius: 1px solid rgb(243, 239, 8);
+}
+button{
+    position: relative;
+    display: flex;
+    width: 50%;
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    transition: all 350ms ease-in-out;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+ button:hover {
+            background-color: blue;
+}
+@media screen and (max-width: 800px){
+    main{
+        width: 100%;
+        flex-direction: column;
+        padding: 15px;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    button{
+        width: 100%;
+        padding: 12px;
+        border-radius: 25px;
+        border: none;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: blue;
+    }
+section {
+                padding: 15px;
+            }
+            
+form {
+                padding: 15px;
+ }
+            
+input {
+                width: 100%;
+                  padding: 12px;
+}
+            
+ button {
+                width: 100%;
+                padding: 12px;
+}
+    header {
+                padding: 15px;
+ }
+
+}
+
+
+
+
+       
+
+       
+        
+
+      
+
+
+
+
+    
+
+       
+
+       
+       
+
+        
